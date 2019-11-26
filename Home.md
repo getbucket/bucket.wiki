@@ -1,5 +1,7 @@
 # Bucket 依赖包管理器
 
+## 基本信息
+
 - [Bucket Schema](bucket-schema) : Bucket包文件结构定义及规则解释
 - [Repositories](repositories) : 了解存储库的类型及其工作方式
 - [Config](config) : 定义了Bucket的配置参数
