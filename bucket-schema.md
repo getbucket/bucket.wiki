@@ -231,12 +231,12 @@ replace字段描述了当前的包是可以作为哪些包的替代品。这些�
 
 **演示**
 
-- 当前包作为指定版本的：CatLib.Core的替代品。
+- 当前包作为指定版本的：CatLib.Core 的替代品。
 
 ```json
 {
  "replace":{
-    "CatLib.Core" : "1.2.3"
+    "catlib/core" : "1.2.3"
   }
 }
 ```
@@ -256,7 +256,7 @@ replace字段描述了当前的包是可以作为哪些包的替代品。这些�
 ```json
 {
  "provide":{
-    "CatLib.ILogger" : "1.0.0"
+    "catlib/ilogger" : "1.0.0"
   }
 }
 ```
