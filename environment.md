@@ -49,31 +49,31 @@
 - **macOS**: `$BUCKET_HOME/cache`
 - **linux**: `$BUCKET_HOME/cache`
 
-该环境变量可以通过配置：[cache-dir](./global-config#cache-dir) 修改。
+该环境变量可以通过配置：[cache-dir](config#cache-dir) 修改。
 
 #### BUCKET_CACHE_REPO_DIR
 
 表示存储库缓存目录，存储bucket类型的元数据，以及存储库类型为github的数据。
 
-该环境变量可以通过配置：[cache-repo-dir](./global-config#cache-repo-dir) 修改。
+该环境变量可以通过配置：[cache-repo-dir](config#cache-repo-dir) 修改。
 
 #### BUCKET_CACHE_VCS_DIR
 
 表示vcs缓存目录，存储通过SCM Git clone的元数据，以便于加速安装。
 
-该环境变量可以通过配置：[cache-vcs-dir](./global-config#cache-vcs-dir) 修改。
+该环境变量可以通过配置：[cache-vcs-dir](config#cache-vcs-dir) 修改。
 
 #### BUCKET_BIN_DIR
 
 通过修改BUCKET_BIN_DIR您可以将二进制文件安装到到`vendor/bin`以外的目录中（该变量指定的目录中）。
 
-该环境变量可以通过配置：[bin-dir](./global-config#bin-dir) 修改。
+该环境变量可以通过配置：[bin-dir](config#bin-dir) 修改。
 
 #### BUCKET_VENDOR_DIR
 
 通过设置BUCKET_VENDOR_DIR环境变量，您可以将bucket的依赖安装到`vendor`以外的其它目录中（该变量指定的目录中）。
 
-该环境变量可以通过配置：[vendor-dir](./global-config#vendor-dir) 修改。
+该环境变量可以通过配置：[vendor-dir](config#vendor-dir) 修改。
 
 #### BUCKET_AUTH
 
