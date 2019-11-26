@@ -50,9 +50,9 @@ Bucket的包管理配置文件，需要命名为: `bucket.json`，并放置在�
 
 ```json
 {
-	"require": {
-                "catlib/core": "^2.0"
-        }
+    "require": {
+        "catlib/core": "^2.0"
+    }
 }
 ```
 
