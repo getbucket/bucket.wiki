@@ -1,3 +1,9 @@
+# Bucket 依赖包管理系统 [![build status](http://gitlab.ztgame.com/tech/Client/Foundation/Bucket/badges/master/build.svg)](http://gitlab.ztgame.com/tech/Client/Foundation/Bucket/commits/master) [![coverage report](http://gitlab.ztgame.com/tech/Client/Foundation/Bucket/badges/master/coverage.svg)](http://gitlab.ztgame.com/tech/Client/Foundation/Bucket/commits/master)
+
+> **Assets:** 
+> - [bucket-cli-master-dev.zip](http://gitlab.ztgame.com/tech/Client/Foundation/Bucket/-/jobs/artifacts/master/download?job=publish_master) : (daily-build) 该版本为master分支的每日(合并)编译版本
+> - [bucket-installer-0.3.0-dev.msi](/uploads/092184d74483ca258c0df36b3bb2fa31/bucket-installer.msi)
+
 ## 基本信息
 
 - [Bucket Schema](definition/schema) : Bucket包文件结构定义及规则解释
@@ -39,3 +45,23 @@
 ## 技术限制
 
 - [运行时dll不可以放在子文件夹中](limit/runtimes-dll)
+
+## 引用
+
+- [为什么默认支持英文](https://stackoverflow.com/questions/3971684/c-sharp-console-font/3971750#3971750)
+- [为什么不强制使用底层命令开启Console ANSI](https://www.jerriepelser.com/blog/using-ansi-color-codes-in-net-console-apps/)
+- [为什么将消息输出到标准错误](appendix/why-output-to-stderr)
+- [使用require安装依赖包而不是install](appendix/use-require-not-install)
+- [shebang](https://www.in-ulm.de/~mascheck/various/shebang)
+
+## 附件
+
+- [bucket-introduction.pptx](/uploads/4769b42c389505a72541bf129c78b056/bucket-introduction.pptx)
+- [bucket-feature.pptx](/uploads/e5626932d5190dc4dbbb2c5e853134f0/bucket-feature.pptx)
+
+## 文献
+
+- [Plugnplay.pdf](/uploads/cda6688c223b21851c7da6cf1f6f76f6/Plugnplay.pdf)
+- [Fosdem2008-solver.pdf](/uploads/1de4c51602ce7d6ea042976fd86c2439/Fosdem2008-solver.pdf)
+- [Optimal_Package_InstallUninstall_Manager__1_.pdf](/uploads/86cfe38f42dfa3b07e95288413cb16eb/Optimal_Package_InstallUninstall_Manager__1_.pdf)
+- [What_do_package_dependencies_tell_us_about_semantic_versioning.pdf](/uploads/7a8a9f1b875f31ac60d589a72f10baec/What_do_package_dependencies_tell_us_about_semantic_versioning.pdf)
