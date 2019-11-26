@@ -1,11 +1,11 @@
 # 基础
 
 - [Schema](bucket-schema)
-- [Repositories](repositories)
 - [Config](config)
 - [Plugin](plugin)
-- [Environment](environment)
 - [Event](event)
+- [Environment](environment)
+- [Repositories](repositories)
 - [Special File](special-file)
 
 ## 命令
