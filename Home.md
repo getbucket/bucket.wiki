@@ -41,7 +41,7 @@
 
 - [运行时dll不可以放在子文件夹中](limit-runtimes-dll)
 
-## 引用
+## Q/A
 
 - [为什么默认支持英文](https://stackoverflow.com/questions/3971684/c-sharp-console-font/3971750#3971750)
 - [为什么不强制使用底层命令开启Console ANSI](https://www.jerriepelser.com/blog/using-ansi-color-codes-in-net-console-apps/)
