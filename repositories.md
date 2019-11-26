@@ -53,7 +53,7 @@ Bucket是一个依赖包管理器，包的本质是一些包含某些内容的�
     "search": "/search.json?q=%query%&type=%type%",
     "provider-includes": {
         "p/provider-latest$%hash%.json": {
-            "sha256": "da9f9dc68c35e22e6c62b3bbba5877262ee1928ecc5709f10f6052fd051b77cf"
+            "sha256": "abc123"
         }
     }
 }
@@ -120,7 +120,7 @@ Bucket是一个依赖包管理器，包的本质是一些包含某些内容的�
     "providers-url": "/p/%package%$%hash%.json",
     "provider-includes": {
         "p/provider-latest$%hash%.json": {
-            "sha256": "da9f9dc68c35e22e6c62b3bbba5877262ee1928ecc5709f10f6052fd051b77cf"
+            "sha256": "abc123"
         }
     }
 }
@@ -128,7 +128,7 @@ Bucket是一个依赖包管理器，包的本质是一些包含某些内容的�
 
 bucket 通过上述`provider-includes`的配置信息得到此存储库提供的软件包名称：
 
-- https://gxpack.org/p/provider-latest$da9f9dc68c35e22e6c62b3bbba5877262ee1928ecc5709f10f6052fd051b77cf.json
+- https://gxpack.org/p/provider-latest$abc123.json
 
 ```json
 {
