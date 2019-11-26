@@ -1,42 +1,48 @@
 ## 索引
 
-- [最简示例](#最简示例)
-- [必须的字段](#必须的字段)
-- - [name](#name)
-- - [version](#version)
-- [包链接](#包链接)
-- - [require](#require)
-- - [require-dev (root only)](#require-devroot-only)
-- - [replace](#replace)
-- - [provide](#provide)
-- - [conflict](#conflict)
-- [基础字段](#基础字段)
-- - [type](#type)
-- - [release-date](#release-date)
-- - [keywords](#keywords)
-- - [homepage](#homepage)
-- - [description](#description)
-- - [license](#license)
-- - [authors](#authors)
-- - [support](#support)
-- - [suggest](#suggest)
-- - [archive](#archive)
-- - [extra](#extra)
-- - [bin](#bin)
-- - [scripts (root only)](#scriptsroot-only)
-- - [deprecated](#deprecated)
-- - [minimum-stability (root only)](#minimum-stabilityroot-only)
-- - [prefer-stable (root only)](#prefer-stableroot-only)
-- - [platform (root only)](#platform-root-only)
-- [特殊字段](#特殊字段)
-- - [config (root only)](#configroot-only)
-- - [repositories (root only)](#repositoriesroot-only)
-- [保留字段](#保留字段)
-- - [dist](#dist)
-- - [source](#source)
-- - [version_normalized](#version_normalized)
-- - [installation_source](#installation_source)
-- [完整的示例](#完整的示例)
+**[最简示例](#最简示例)**
+
+**[必须的字段](#必须的字段)**
+- [name](#name)
+- [version](#version)
+
+**[包链接](#包链接)**
+- [require](#require)
+- [require-dev (root only)](#require-devroot-only)
+- [replace](#replace)
+- [provide](#provide)
+- [conflict](#conflict)
+
+**[基础字段](#基础字段)**
+- [type](#type)
+- [release-date](#release-date)
+- [keywords](#keywords)
+- [homepage](#homepage)
+- [description](#description)
+- [license](#license)
+- [authors](#authors)
+- [support](#support)
+- [suggest](#suggest)
+- [archive](#archive)
+- [extra](#extra)
+- [bin](#bin)
+- [scripts (root only)](#scriptsroot-only)
+- [deprecated](#deprecated)
+- [minimum-stability (root only)](#minimum-stabilityroot-only)
+- [prefer-stable (root only)](#prefer-stableroot-only)
+- [platform (root only)](#platform-root-only)
+
+**[特殊字段](#特殊字段)**
+- [config (root only)](#configroot-only)
+- [repositories (root only)](#repositoriesroot-only)
+
+**[保留字段](#保留字段)**
+- [dist](#dist)
+- [source](#source)
+- [version_normalized](#version_normalized)
+- [installation_source](#installation_source)
+
+**[完整的示例](#完整的示例)**
 
 ## 最简示例
 
@@ -44,8 +50,9 @@ Bucket的包管理配置文件，需要命名为: `bucket.json`，并放置在�
 
 ```json
 {
-	"name": "foo",
-	"version": "1.0.0",
+	"require": {
+                "catlib/core": "^2.0"
+        }
 }
 ```
 
