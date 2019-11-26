@@ -566,7 +566,7 @@ Bucket允许您通过脚本事件来挂钩到不同的[安装事件](event)或�
 
 #### minimum-stability(root only)
 
-表示所使用依赖包的最低稳定性标记，有效值有：`dev`, `alpha`, `beta`, `RC`(大小写敏感), `stable`，默认值为：`stable`
+表示所使用依赖包的最低稳定性标记，有效值有：`dev`, `alpha`, `beta`, `RC`, `stable`，默认值为：`stable`
 
 如果您在包中内联设定了包的稳定性版本，那么该设定将会覆盖当前设定。
 
