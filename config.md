@@ -103,7 +103,7 @@ Home目录，值取自`USERPROFILE`或者`HOME`环境变量。
 
 ## vendor-dir
 
-默认值为：`vendor`。如果需要，可以将依赖项安装到其他目​​录中。在`vendor-dir`中可以使用**$HOME**或者**~**替换为你的home文件夹路径。
+默认值为：`vendor`。如果需要，可以将依赖项安装到其他目​​录中。在`vendor-dir`中可以使用 **$HOME** 或者 **~** 替换为你的home文件夹路径。
 
 该参数允许使用**string**类型。
 
