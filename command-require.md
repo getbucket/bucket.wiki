@@ -19,7 +19,7 @@ $ bucket require [<package-name@version>]
 
 - **--prefer-source**：偏爱使用源码的模式进行安装
 - **--prefer-dist**：偏爱发行版本的模式进行安装
-- **--dry-run**:演示(模拟)一个包安装的过程，并不会对项目进行任何修改。这对于调试时非常有用。
+- **--dry-run**：演示(模拟)一个包安装的过程，并不会对项目进行任何修改。这对于调试时非常有用。
 - **--no-scripts**：安装完成后不执行packge.json中定义的脚本。
 - **--no-progress**：取消下载的进度条显示
 - **--no-suggest**：取消建议包显示
