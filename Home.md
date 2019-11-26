@@ -6,3 +6,4 @@
 - [Repositories](repositories) : 了解存储库的类型及其工作方式
 - [Config](config) : 定义了Bucket的配置参数
 - [Plugin](plugin) : Bucket的插件系统，能够对一些行为进行私有定制
+- [Environment](environment) : 环境变量及解释
