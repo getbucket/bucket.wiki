@@ -1,12 +1,12 @@
 # 基础
 
-- [Schema](bucket-schema)
-- [Config](config)
-- [Plugin](plugin)
-- [Event](event)
-- [Environment](environment)
-- [Repositories](repositories)
-- [Special File](special-file)
+- [Bucket Schema](bucket-schema)
+- [配置信息](config)
+- [插件系统](plugin)
+- [全局事件](event)
+- [环境变量](environment)
+- [存储库](repositories)
+- [特殊文件](special-file)
 
 ## 命令
 
