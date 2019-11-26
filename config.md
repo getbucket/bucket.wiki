@@ -1,7 +1,3 @@
-## 获取变量：{$variable-name}
-
-所有的配置文件支持以`{$变量名}`的方式来动态获取一个变量。
-
 ## 索引
 
 - [home](#home)
@@ -28,6 +24,10 @@
 - [cache-files-ttl](#cache-files-ttl)
 - [cache-files-maxsize](#cache-files-maxsize)
 - [sort-packages](#sort-packages)
+
+## 获取变量：{$variable-name}
+
+所有的配置文件支持以`{$变量名}`的方式来动态获取一个变量。
 
 ## home
 
