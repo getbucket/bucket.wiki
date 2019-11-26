@@ -145,9 +145,9 @@ Home目录，值取自`USERPROFILE`或者`HOME`环境变量。
 
 ## bin-compat
 
-默认为：`auto`。该配置确定要安装的二进制文件的兼容性。如果是**auto**则Bucket仅在Windows上安装**.bat**代理文件。如果设置为**full**则将为每个二进制文件安装Windows的.bat文件和基于Unix操作系统的脚本。如果您在Linux VM(例如：cygwin)中运行Bucket但仍希望.bat代理可用于Windows操作系统，则此功能非常有用。
+默认为：`auto`。该配置确定要安装的二进制文件的兼容性。如果是 **auto** 则Bucket仅在Windows上安装 **.bat** 代理文件。如果设置为 **full** 则将为每个二进制文件安装Windows的.bat文件和基于Unix操作系统的脚本。如果您在Linux VM(例如：cygwin)中运行Bucket但仍希望.bat代理可用于Windows操作系统，则此功能非常有用。
 
-参数值必须为：**auto**,**full**其中之一.
+参数值必须为： **auto**, **full** 其中之一.
 
 该参数只允许为**string**类型.
 
