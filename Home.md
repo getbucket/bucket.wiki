@@ -39,7 +39,7 @@
 
 ## 技术限制
 
-- [运行时dll不可以放在子文件夹中](limit-runtimes-dll)
+- [bucket自动更新限制](limit-runtimes-dll)
 
 ## Q/A
 
