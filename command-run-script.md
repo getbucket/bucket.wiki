@@ -4,8 +4,8 @@
 
 在不同的操作系统中会使用下面命令行工具：
 
-- unix: /bin/sh
-- windows: cmd.exe
+- **unix**: /bin/sh
+- **windows**: cmd.exe
 
 如果您定义了[BUCKET_SCRIPT_SHELL](environment#bucket_script_shell )环境变量，那么会使用[BUCKET_SCRIPT_SHELL](environment#bucket_script_shell )中提供的脚本程序
 
