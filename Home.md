@@ -3,6 +3,7 @@
 ## 环境需求
 
 - [git 1.7.0+](https://git-scm.com/)
+- [dotnet core 3.0+](https://dotnet.microsoft.com/download)
 
 ## 基本信息
 
