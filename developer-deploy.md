@@ -1,8 +1,8 @@
-## 由 getbucket.gxpack.org 构建(公网)
+## 由 getbucket.gxpack.org 构建
 
 webhook触发地址：`https://getbucket.gxpack.org/webhook`，引发构建。
 
-## 将 Bucket 编译的版本提交到 getbucket.gxpack.org (内部网络)
+## 将 Bucket 编译的版本提交到 getbucket.gxpack.org
 
 > 已弃用
 
