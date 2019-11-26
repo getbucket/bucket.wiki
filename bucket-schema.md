@@ -653,11 +653,6 @@ Bucket允许您通过脚本事件来挂钩到不同的[安装事件](event)或�
       "dist": {
           "url": "https://foo.com/bar/baz-3.1.7.zip",
           "type": "zip"
-      },
-      "source": {
-          "url": "http://foo.com/svn/",
-          "type": "svn",
-          "reference": "tags/baz_3_1_7/distribution/"
       }
     }
   ]
