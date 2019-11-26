@@ -22,6 +22,8 @@
 
 授权文件可以放在`{$home}/auth.json` 作为全局授权使用，或是`项目路径/auth.json`作为项目授权使用。
 
+授权文件应该被vcs忽略。
+
 ```json
 {
     "github-oauth" : {
