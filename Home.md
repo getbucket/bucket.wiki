@@ -2,8 +2,8 @@
 
 ## 环境需求
 
-- [git 1.7.0+](https://git-scm.com/)
 - [dotnet core 3.0+](https://dotnet.microsoft.com/download)
+- [git 1.7.0+](https://git-scm.com/) (可选，用于源码级部署)
 
 ## 基本信息
 
