@@ -14,7 +14,7 @@ bucket 采用根据日期自动命名文件版本的规则，会自动从您的�
 - - **Revision**: 自午夜0点以来的秒数除以2 (操作系统规定该值不能超过65535)
 - **AssemblyInformationalVersion**：该属性记录的是人类可读的版本(通常是release tag版本)，如果是快照版本使用`+{sha(7)}`来表示快照的commit sha值以便于进行追述. 该字段必须符合semver版本标准，并且可以被GameBox.Semver解析
 
-下面是 [powershell 版本生成]($29) 的示例：
+下面是 [powershell 版本生成](https://github.com/getbucket/bucket/blob/master/build.ps1) 的示例：
 
 ```powershell
 .\build.ps1 -version 0.3.0-alpha.1+abc123
