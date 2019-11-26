@@ -30,10 +30,6 @@
 - [plugin](command-plugin) : 列出所有安装的插件包。
 - [self-update](command-self-update) : 自动更新以升级bucket程序
 
-## 插件
-
-- [unity installer](#) : 该插件让Bucket支持对于**unity**类型项目的安装。
-
 ## 开发者
 
 - [版本命名规范](developer-versions)
@@ -52,10 +48,3 @@
 - [为什么将消息输出到标准错误](appendix-why-output-to-stderr)
 - [使用require安装依赖包而不是install](appendix-use-require-not-install)
 - [shebang](https://www.in-ulm.de/~mascheck/various/shebang)
-
-## 文献
-
-- [Plugnplay.pdf](#)
-- [Fosdem2008-solver.pdf](#)
-- [Optimal_Package_InstallUninstall_Manager__1_.pdf](#)
-- [What_do_package_dependencies_tell_us_about_semantic_versioning.pdf](#)
