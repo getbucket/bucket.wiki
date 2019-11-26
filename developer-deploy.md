@@ -1,7 +1,5 @@
 ## 将 Bucket 编译的版本提交到 getbucket.gxpack.org
 
-> 这是一个临时方案
-
 以 `POST` 的形式上传文件至：https://getbucket.gxpack.org/upload/{channel}/{version}
 
 - **source**: 为发布的频道，有效值为：`stable`, `preview`, `dev`
