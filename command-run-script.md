@@ -24,7 +24,7 @@ aliases: run
 
 ## 选项
 
-- **--timeout**:设定脚本执行的超时时间（秒），默认情况下会使用[BUCKET_PROCESS_TIMEOUT](environment#bucket_process_timeout)定义的值(如果没有定义则为-1无限时长)，设定为 -1 可以不限制脚本执行时间。所有依赖项的脚本共享超时时间。
+- **--timeout**：设定脚本执行的超时时间（秒），默认情况下会使用[BUCKET_PROCESS_TIMEOUT](environment#bucket_process_timeout)定义的值(如果没有定义则为-1无限时长)，设定为 -1 可以不限制脚本执行时间。所有依赖项的脚本共享超时时间。
 - **--dev**: 设定脚本执行的模式为开发者模式
 - **--no-dev**：设定脚本执行的模式为非开发者模式
 - **--list**：列出出所有可以用的脚本清单
