@@ -11,13 +11,13 @@ bucket 的公钥分为2类：**开发者公钥** 和 **正式版本公钥**，�
 bucket 会从下载更新包的路径中通过添加`.sig`扩展名来检索服务器的签名，例如从服务器请求一个更新包：
 
 ```shell
-https://getbucket.org/releases/1.2.0/bucket.zip
+https://getbucket.gxpack.org/releases/1.2.0/bucket.zip
 ```
 
 那么对应的签名数据为：
 
 ```shell
-https://getbucket.org/releases/1.2.0/bucket.zip.sig
+https://getbucket.gxpack.org/releases/1.2.0/bucket.zip.sig
 ```
 
 ```json
