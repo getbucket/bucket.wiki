@@ -1,5 +1,9 @@
 # Bucket 依赖包管理器
 
+## 环境需求
+
+- [git 1.7.0+](https://git-scm.com/)
+
 ## 基本信息
 
 - [Bucket Schema](bucket-schema) : Bucket包文件结构定义及规则解释
