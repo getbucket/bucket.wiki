@@ -1,4 +1,8 @@
-## 将 Bucket 编译的版本提交到 getbucket.gxpack.org
+## 由 getbucket.gxpack.org 构建(公网)
+
+webhook触发地址：`https://getbucket.gxpack.org/webhook`，引发构建。
+
+## 将 Bucket 编译的版本提交到 getbucket.gxpack.org (内部网络)
 
 以 `POST` 的形式上传文件至：https://getbucket.gxpack.org/upload/{channel}/{version}
 
