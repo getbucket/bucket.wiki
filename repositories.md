@@ -158,7 +158,7 @@ bucket 通过上述`provider-includes`的配置信息得到此存储库提供的
                 "name": "test/foo",
                 "description": "This is the test project with the bucket.",
                 "keywords": ["foo", "test"],
-                "homepage": "http://docs.ztgame.com/test-foo",
+                "homepage": "http://example.com/test-foo",
                 "version": "1.0.0",
                 "version_normalized": "1.0.0.0",
                 "license": ["MIT"],
@@ -168,7 +168,7 @@ bucket 通过上述`provider-includes`的配置信息得到此存储库提供的
                 }],
                 "source": {
                     "type": "git",
-                    "url": "http://gitlab.ztgame.com/candycat/foo",
+                    "url": "http://example.com/candycat/foo",
                     "reference": "7ed16cfeb8c180108e62be0f54571b802317cee0"
                 },
                 "dist": null,
