@@ -2,8 +2,6 @@
 
 > 现阶段尚未提供服务器，所以您需要手动设定存储库地址
 
-- [特性清单](feature)
-
 ## 环境需求
 
 - [dotnet core 3.0+](https://dotnet.microsoft.com/download)
