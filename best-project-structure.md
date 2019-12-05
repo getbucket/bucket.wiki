@@ -44,7 +44,7 @@ src/                export-ignore
 
 ```tree
 netstandard2.0/
---project.dll
+-- project.dll
 bucket.json
 LICENSE
 README.md
